@@ -5,7 +5,7 @@ First run `ifconfig` , then find the broadcast address of wireless network.
 
 If, for example broadcast address is 192.168.43.255 and netmask is 255.255.255.0,
 
-then run, `nmap -sV -p 22 192.168.43.1-255`, this will show all the running host in this network and their operating systems, open ports and services and host names.
+then run, `nmap -sV -p 22 192.168.43.0-255`, this will show all the running host in this network and their operating systems, open ports and services and host names.
 
 # Connecting With SSH
 If for example, Pi's IP is 192.168.43.192, 
