@@ -9,6 +9,7 @@ then run, `nmap -sV -p 22 192.168.43.1-255`, this will show all the running host
 
 # Connecting With SSH
 If for example, Pi's IP is 192.168.43.192, 
+
 run `ssh pi@192.168.43.192`, hint: password is same as hotspot password
 
 # Establishing a Remote Desktop
