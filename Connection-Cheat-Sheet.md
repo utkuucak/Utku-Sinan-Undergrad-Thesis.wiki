@@ -14,6 +14,9 @@ run `ssh pi@192.168.43.192`, hint: password is same as hotspot password
 
 # Establishing a Remote Desktop
 When connected with ssh; at Pi console,
+
 `vncserver :1 -geometry 1024x600 -depth 16 -pixelformat rgb565`
 
-On laptop console, `vncviewer 192.168.43.192:5901`
+On laptop console,
+
+ `vncviewer 192.168.43.192:5901`,
